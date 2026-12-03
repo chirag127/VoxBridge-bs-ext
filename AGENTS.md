@@ -48,7 +48,7 @@ submodule path and URL separately in the owning workspace checkout.
 ## OKF documentation gap
 
 No repository-specific OKF format or bundle is defined. The workspace requires
-OKF documentation in `okf/`, but its format must be established before creating
+OKF documentation in `C:/ws/okf/projects/VoxBridge-bs-ext.md`, but its format must be established before creating
 a bundle. Report this gap; do not invent a format or silently import an obsolete
 workspace-wide documentation layout.
 
@@ -66,3 +66,7 @@ workspace-wide documentation layout.
         <a href="https://buymeacoffee.com/chirag127">Buy me a coffee</a>
     </p>
 </footer>
+
+## OKF
+
+Repository-local OKF v0.2 documentation is maintained in centralized workspace OKF (`C:/ws/`C:/ws/okf/projects/VoxBridge-bs-ext.md`projects/VoxBridge-bs-ext.md`).
