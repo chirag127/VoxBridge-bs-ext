@@ -46,4 +46,4 @@ git ls-files --stage
 ```
 
 Healthy output lists `.markdownlint.jsonc`, `AGENTS.md`, and `README.md`
-(and `okf/` files once committed), each with mode `100644`.
+plus the `okf/` notes, each with mode `100644`.
