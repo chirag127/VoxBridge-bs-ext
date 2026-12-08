@@ -45,12 +45,11 @@ workspace URL is `https://github.com/chirag127/VoxBridge-bs-ext.git`; equivalent
 HTTPS URLs with or without `.git`, and SSH URLs, are valid. Verify the workspace's
 submodule path and URL separately in the owning workspace checkout.
 
-## OKF documentation gap
+## Knowledge
 
-No repository-specific OKF format or bundle is defined. The workspace requires
-OKF documentation in `C:/ws/okf/projects/VoxBridge-bs-ext.md`, but its format must be established before creating
-a bundle. Report this gap; do not invent a format or silently import an obsolete
-workspace-wide documentation layout.
+Read [okf/index.md](okf/index.md) first. It links the local notes on
+architecture and commands. Shared workspace guidance lives in
+`C:/ws/okf/index.md`.
 
 <footer class="hire-me">
     <h3>Hire me</h3>
@@ -66,7 +65,3 @@ workspace-wide documentation layout.
         <a href="https://buymeacoffee.com/chirag127">Buy me a coffee</a>
     </p>
 </footer>
-
-## OKF
-
-Repository-local OKF v0.2 documentation is maintained in centralized workspace OKF (`C:/ws/`C:/ws/okf/projects/VoxBridge-bs-ext.md`projects/VoxBridge-bs-ext.md`).
