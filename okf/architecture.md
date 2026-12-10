@@ -16,5 +16,5 @@ Planned scope: local-first video dubbing for Edge and Firefox, without paid
 inference APIs. How dubbing will work (speech-to-text, translation, speech
 synthesis) is not defined yet. [GUESS] It will be a Manifest V3 extension.
 
-`AGENTS.md` says the repository has a GPL-3.0 license, but no LICENSE file is
-tracked in Git as of 2026-12-07.
+The repository is licensed under MIT (`LICENSE`, added 2026-12-10 by owner
+decision). An earlier GPL-3.0 file was removed in commit `80cbe04`.

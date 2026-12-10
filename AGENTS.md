@@ -3,8 +3,8 @@
 ## Scope and responsibilities
 
 This repository is the scaffold for local-first video dubbing for Edge and
-Firefox. It currently contains documentation and a GPL-3.0 license, not a
-buildable browser extension.
+Firefox. It currently contains documentation and an MIT license (added
+2026-12-10, owner decision), not a buildable browser extension.
 
 - Coordination: keep the repository name, origin URL, and workspace submodule
   registration consistent; preserve unrelated changes and other worktrees.
