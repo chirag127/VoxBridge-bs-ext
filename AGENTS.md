@@ -15,7 +15,7 @@ Firefox. It currently contains documentation and an MIT license (added
 ## Repository identity and constraints
 
 - Repository: `chirag127/VoxBridge-bs-ext`; default branch: `main`.
-- Workspace location: `repos/own/public/browser-extensions/VoxBridge-bs-ext`.
+- Workspace location: `repos/own/public/browser-extensions/extensions/VoxBridge-bs-ext`.
 - The workspace tracks this repository as a submodule, not as copied source.
 - Use a separate review branch and the workspace's reviewed-PR process. Do not
   publish unreviewed changes directly to the default branch.
